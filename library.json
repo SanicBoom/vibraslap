@@ -1,0 +1,12 @@
+{
+  "name": "vibraslap",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "legacy_rr1": "legacy/vibraslap_rr1.wav",
+    "legacy_rr2": "legacy/vibraslap_rr2.wav",
+    "legacy_rr3": "legacy/vibraslap_rr3.wav",
+    "legacy_rr4": "legacy/vibraslap_rr4.wav"
+  }
+}
